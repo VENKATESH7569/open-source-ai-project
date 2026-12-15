@@ -6,9 +6,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
-**[Open the RepoPilot website and browser demo](https://flotheunissen.github.io/open-source-ai-project/)** (available after the one-time GitHub Pages setup; see [deployment instructions](docs/DEPLOYMENT.md))
+**[Try the free browser demo — no account or installation needed](https://flotheunissen.github.io/open-source-ai-project/)** · [View the source on GitHub](https://github.com/flotheunissen/open-source-ai-project)
 
-RepoPilot inspects the structure of a local project and checks for eight practical repository hygiene signals: project documentation, an open-source licence, automated tests, continuous integration, contribution guidance, ignore rules, a security policy, and examples or documentation.
+RepoPilot is a free, open-source Python repository health checker for maintainers and contributors. It inspects the structure of a local project and checks for eight practical repository hygiene signals: project documentation, an open-source licence, automated tests, continuous integration, contribution guidance, ignore rules, a security policy, and examples or documentation.
 
 It produces a weighted score, a letter grade, and specific next steps. RepoPilot is intentionally transparent and lightweight: the current command-line version checks for expected files and directories only. It does **not** judge whether source code is correct or secure.
 
