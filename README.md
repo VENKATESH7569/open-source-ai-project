@@ -2,9 +2,15 @@
 
 **A local-first repository health checker that turns common open-source maintenance signals into an actionable report.**
 
+[![Tests](https://github.com/flotheunissen/open-source-ai-project/actions/workflows/tests.yml/badge.svg)](https://github.com/flotheunissen/open-source-ai-project/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
+
+**[Open the RepoPilot website and browser demo](https://flotheunissen.github.io/open-source-ai-project/)**
+
 RepoPilot inspects the structure of a local project and checks for eight practical repository hygiene signals: project documentation, an open-source licence, automated tests, continuous integration, contribution guidance, ignore rules, a security policy, and examples or documentation.
 
-It produces a weighted score, a letter grade, and specific next steps. RepoPilot is intentionally transparent and lightweight: the current version checks for expected files and directories only. It does **not** judge whether source code is correct or secure.
+It produces a weighted score, a letter grade, and specific next steps. RepoPilot is intentionally transparent and lightweight: the current command-line version checks for expected files and directories only. It does **not** judge whether source code is correct or secure.
 
 ## Why RepoPilot?
 
@@ -18,6 +24,7 @@ A project can be useful and still be difficult for new contributors to understan
 - JSON output for scripts and automation.
 - Local-first operation: no source files are uploaded and no network calls are made.
 - Automated tests and a GitHub Actions workflow.
+- Interactive browser demo that analyses selected folder paths locally.
 
 ## Requirements
 
@@ -35,33 +42,21 @@ python -m pip install -e ".[dev]"
 
 ## Quick start
 
-Analyze the current directory:
-
 ```bash
 repopilot .
 ```
 
-Analyze a different project and save a Markdown report:
+Save a Markdown report or generate JSON:
 
 ```bash
-repopilot /path/to/project --output report.md
-```
-
-Generate JSON for another tool to consume:
-
-```bash
+repopilot . --output report.md
 repopilot . --json --output report.json
 ```
 
-Run the test suite:
+Run checks:
 
 ```bash
 pytest
-```
-
-Run lint checks:
-
-```bash
 ruff check .
 ```
 
@@ -80,25 +75,21 @@ ruff check .
 
 See [docs/SCORING.md](docs/SCORING.md) for the scoring model and its limitations.
 
-## Privacy
+## Privacy and limitations
 
-RepoPilot currently inspects directory and file names only. It does not read source-code contents, contact GitHub, or transmit repository data. The report is generated on the machine where the command is run.
+The command-line tool currently inspects expected paths only. The browser demo reads directory and file names selected by the user; it does not read file contents or upload files. The score is a lightweight maintenance checklist, not a quality certificate. A file may exist without containing useful guidance, and the presence of tests does not prove that the tests are comprehensive. RepoPilot does not currently perform static analysis, dependency auditing, secret scanning, or vulnerability detection.
 
-## Limitations
+## Contributing
 
-The score is a lightweight maintenance checklist, not a quality certificate. A file may exist without containing useful guidance, and the presence of tests does not prove that the tests are comprehensive. RepoPilot does not currently perform static analysis, dependency auditing, secret scanning, or vulnerability detection.
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md), add tests for behavior changes, and run the test and lint commands before submitting a pull request.
 
 ## Roadmap
 
 - [ ] Optional GitHub API integration for public repository metadata.
 - [ ] Configurable checks for different languages and project types.
-- [ ] HTML report output.
+- [ ] HTML report output from the CLI.
 - [ ] Baseline comparison between report runs.
 - [ ] Extensible interface for community-maintained checks.
-
-## Contributing
-
-Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md), add tests for behavior changes, and run the test and lint commands before submitting a pull request.
 
 ## License
 
