@@ -2,6 +2,28 @@
 
 These are potential discovery listings that do not require connecting a social-media account. A listing is never guaranteed; use only the facts below and keep the early-stage status and limitations clear.
 
+## Ready now: zero-account discovery forms
+
+### KipFound
+
+[Submit a tool to KipFound](https://kipfound.com/submit/)
+
+KipFound says submissions are free, manually reviewed, and do not require an account. Contact details are optional.
+
+Suggested submission:
+
+- Tool URL: https://flotheunissen.github.io/open-source-ai-project/
+- GitHub repository: https://github.com/flotheunissen/open-source-ai-project
+- Description: RepoPilot is a free, MIT-licensed Python CLI and browser demo for checking eight common repository-maintenance signals. It produces a transparent score and practical next steps. It checks paths and filenames only; it is not a code-quality or security scanner.
+- How to try it: Open the browser demo and select a local project folder, or follow the README to install the Python CLI from source. The browser demo reads filenames only and does not upload project files.
+- Contact: optional; leave blank if no reply is needed.
+
+### Ignlab Launch
+
+[Submit to Ignlab Launch](https://launch.ignlab.net/)
+
+The directory says submissions are free and do not require an account. It reviews listings before publishing. Use the same RepoPilot description above and select Developer Tools if the category is offered.
+
 ## Ready now: llms.txt index
 
 The website publishes a concise machine-readable project map at:
@@ -21,7 +43,7 @@ Suggested form values:
 - Categories: Developer Tools, Open Source, Python, Repository Management
 - Description: Free, MIT-licensed Python CLI and browser demo that checks eight repository-maintenance signals locally and provides a transparent score and practical next steps. It checks paths and filenames only; it is not a code-quality or security scanner.
 
-The `llms.txt` convention is an emerging site-description format. Publishing it or listing it does not guarantee that search engines or AI assistants will crawl, index, cite, or recommend RepoPilot.
+The `llms.txt` convention is an emerging site-description format. Publishing it or listing it does not guarantee that search engines or AI assistants will crawl, index, cite, or recommend RepoPilot. A no-sign-in form is available at [llmstxt.cc/add](https://llmstxt.cc/add); the form asks for site metadata and a public `llms.txt` URL.
 
 ## Possible later listings
 
