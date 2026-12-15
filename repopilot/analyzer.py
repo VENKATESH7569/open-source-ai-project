@@ -1,9 +1,9 @@
 """Repository structure checks and actionable health recommendations."""
 from __future__ import annotations
 
+from collections.abc import Iterable
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from collections.abc import Iterable
 
 
 @dataclass(frozen=True)
