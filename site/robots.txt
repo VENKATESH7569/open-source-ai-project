@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flotheunissen.github.io/open-source-ai-project/sitemap.xml
