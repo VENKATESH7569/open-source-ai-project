@@ -22,30 +22,34 @@ I'm looking for honest feedback on whether these checks are useful, what is miss
 
 This is an early MVP, so bug reports and constructive criticism are especially welcome.
 
-## Hacker News / Show HN draft
+## Channels with special posting rules
 
-**Title:** Show HN: RepoPilot – a local-first checklist for repository maintenance
+- **Hacker News / Show HN:** HN explicitly says not to post generated or AI-edited text. It also expects something the submitter has personally worked on and can discuss. Do not copy an AI-written draft into HN; only consider a submission written entirely in your own words if you can answer technical questions about the project. See https://news.ycombinator.com/newsguidelines.html and https://news.ycombinator.com/showhn.html.
+- **DEV Community:** AI-assisted articles are allowed only with disclosure, but DEV explicitly prohibits AI-assisted/generated articles whose purpose is to promote your own product or build SEO backlinks. A RepoPilot launch article is therefore not an appropriate use of that channel. See https://dev.to/guidelines-for-ai-assisted-articles-on-dev/.
 
-**Body:**
+## Bluesky / Mastodon draft
 
-RepoPilot is a small Python CLI and browser demo for checking common repository-maintenance signals. It looks for documentation, a licence, tests, CI, contribution guidance, ignore rules, a security policy, and examples/docs. Each signal has an explicit weight, and the output includes actionable next steps.
+I'm maintaining an early open-source project called RepoPilot: a small Python CLI and browser demo that checks eight repository-maintenance signals and turns missing pieces into a practical checklist.
 
-The current implementation is intentionally conservative: it inspects expected paths and names only. It does not inspect source-code contents, perform vulnerability analysis, or send repository data to a service.
+It is local-first: the CLI checks expected paths, and the browser demo reads file names only. No source files are uploaded. It is not a code-quality or security scanner.
 
-I'd appreciate feedback on the checks, scoring model, and what would make this useful in a real maintainer workflow.
+I'd welcome constructive feedback on which checks are useful and what is missing.
 
-Source: https://github.com/flotheunissen/open-source-ai-project/
+Try the browser demo: https://flotheunissen.github.io/open-source-ai-project/
+Source: https://github.com/flotheunissen/open-source-ai-project
 
-## DEV Community article outline
+## LinkedIn draft
 
-**Title:** A tiny local-first checklist for healthier open-source repositories
+I'm working on RepoPilot, an early-stage open-source tool for maintainers who want a quick view of common repository setup signals.
 
-1. Explain the problem: useful repositories can still be hard for newcomers to evaluate.
-2. Introduce the eight checks and their published weights.
-3. Show installation and a sample CLI report.
-4. Explain the privacy boundary and current limitations.
-5. Ask readers which checks are missing or misleading.
-6. Link the source and contribution guide.
+It checks for documentation, a licence, tests, CI, contribution guidance, ignore rules, a security policy, and examples or docs. The result is a transparent score with practical next steps.
+
+The current version is deliberately lightweight: it checks for expected paths and filenames rather than analysing source code. The browser demo runs locally in the browser and does not upload project files.
+
+Feedback on the checks, scoring model, and missing signals is welcome.
+
+Demo: https://flotheunissen.github.io/open-source-ai-project/
+Code: https://github.com/flotheunissen/open-source-ai-project
 
 ## Before posting
 
