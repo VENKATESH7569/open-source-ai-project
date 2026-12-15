@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
-**[Open the RepoPilot website and browser demo](https://flotheunissen.github.io/open-source-ai-project/)**
+**[Open the RepoPilot website and browser demo](https://flotheunissen.github.io/open-source-ai-project/)** (available after the one-time GitHub Pages setup; see [deployment instructions](docs/DEPLOYMENT.md))
 
 RepoPilot inspects the structure of a local project and checks for eight practical repository hygiene signals: project documentation, an open-source licence, automated tests, continuous integration, contribution guidance, ignore rules, a security policy, and examples or documentation.
 
