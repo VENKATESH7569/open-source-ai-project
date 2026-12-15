@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="RepoPilot is a local-first repository health checker that turns open-source maintenance signals into clear, actionable next steps.">
+  <meta property="og:title" content="RepoPilot — Make your repository easier to trust">
+  <meta property="og:description" content="A transparent, local-first checklist for healthier open-source repositories.">
+  <meta property="og:type" content="website">
+  <title>RepoPilot — Repository health, made actionable</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="RepoPilot home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>RepoPilot</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#checks">What it checks</a>
+      <a href="#try-it">Live demo</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/flotheunissen/open-source-ai-project" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> OPEN SOURCE · LOCAL FIRST · PYTHON</div>
+        <h1>Make your repository<br><span>easier to trust.</span></h1>
+        <p class="hero-lede">RepoPilot checks the small things that make a project welcoming and maintainable — then turns gaps into a practical next-step list.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#try-it">Try the browser demo <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://github.com/flotheunissen/open-source-ai-project" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="check-dot">✓</span> Your project stays on your device. The demo reads file names only.</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative repository health report">
+        <div class="window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>repopilot · report</span><span class="window-lock">LOCAL</span></div>
+          <div class="terminal">
+            <div class="terminal-muted">$ repopilot ./my-project</div>
+            <div class="terminal-title">Repository health report</div>
+            <div class="score-row"><div class="score-ring"><strong>75</strong><small>/ 100</small></div><div><div class="score-grade">Grade B</div><div class="score-caption">A useful foundation</div></div></div>
+            <div class="mini-check"><span class="mini-pass">✓</span><span>Documentation</span><b>15/15</b></div>
+            <div class="mini-check"><span class="mini-pass">✓</span><span>Automated tests</span><b>20/20</b></div>
+            <div class="mini-check"><span class="mini-miss">!</span><span>Contribution guide</span><b>0/10</b></div>
+            <div class="mini-check"><span class="mini-miss">!</span><span>Security policy</span><b>0/5</b></div>
+            <div class="terminal-foot">↳ 3 practical improvements identified</div>
+          </div>
+        </div>
+        <div class="floating-tag"><span>◎</span> No upload. No account.</div>
+      </div>
+    </section>
+
+    <section class="trust-strip shell" aria-label="Project principles">
+      <div><strong>8</strong><span>maintenance signals</span></div>
+      <div><strong>0</strong><span>source files uploaded</span></div>
+      <div><strong>100</strong><span>maximum score</span></div>
+      <div><strong>MIT</strong><span>open-source license</span></div>
+    </section>
+
+    <section class="section shell" id="how-it-works">
+      <div class="section-heading">
+        <div class="eyebrow">A SIMPLE WORKFLOW</div>
+        <h2>Understand the state of your project.</h2>
+        <p>Run it locally in your terminal, or try the browser demo below by selecting a project folder.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌁</div><h3>Choose a repository</h3><p>Point RepoPilot at a local project directory. It only inspects expected paths and names.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">◫</div><h3>See the signals</h3><p>Eight checks are scored with transparent weights. A missing file is shown as a suggestion, not a hidden penalty.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Take the next step</h3><p>Read actionable recommendations and export a Markdown or JSON report for your workflow.</p></article>
+      </div>
+    </section>
+
+    <section class="section checks-section" id="checks">
+      <div class="shell">
+        <div class="section-heading">
+          <div class="eyebrow">WHAT GETS CHECKED</div>
+          <h2>Eight clear signals. No mystery score.</h2>
+          <p>Each check has a published weight. See exactly what RepoPilot looks for.</p>
+        </div>
+        <div class="checks-grid">
+          <div class="check-card"><span class="check-symbol">▤</span><div><h3>Documentation</h3><p>Looks for a README file.</p></div><b>15 pts</b></div>
+          <div class="check-card"><span class="check-symbol">©</span><div><h3>Open-source license</h3><p>Looks for a license file.</p></div><b>15 pts</b></div>
+          <div class="check-card"><span class="check-symbol">✓</span><div><h3>Automated tests</h3><p>Looks for tests or test configuration.</p></div><b>20 pts</b></div>
+          <div class="check-card"><span class="check-symbol">⟳</span><div><h3>Continuous integration</h3><p>Looks for GitHub Actions workflows.</p></div><b>15 pts</b></div>
+          <div class="check-card"><span class="check-symbol">＋</span><div><h3>Contribution guide</h3><p>Looks for CONTRIBUTING.md.</p></div><b>10 pts</b></div>
+          <div class="check-card"><span class="check-symbol">⊘</span><div><h3>Ignore rules</h3><p>Looks for .gitignore.</p></div><b>10 pts</b></div>
+          <div class="check-card"><span class="check-symbol">⌑</span><div><h3>Security policy</h3><p>Looks for SECURITY.md.</p></div><b>5 pts</b></div>
+          <div class="check-card"><span class="check-symbol">⌘</span><div><h3>Examples or docs</h3><p>Looks for examples/ or docs/.</p></div><b>10 pts</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell demo-section" id="try-it">
+      <div class="section-heading">
+        <div class="eyebrow">TRY IT IN YOUR BROWSER</div>
+        <h2>Get a quick repository check.</h2>
+        <p>Select a project folder from your device. The demo reads file paths in your browser and does not upload files.</p>
+      </div>
+      <div class="demo-panel">
+        <div class="demo-controls">
+          <div class="demo-label">LOCAL FOLDER SCAN</div>
+          <label class="folder-picker" for="folder-input"><span class="folder-icon">▱</span><span><strong>Choose a project folder</strong><small>Folder contents stay in this browser</small></span><span class="picker-arrow">→</span></label>
+          <input id="folder-input" type="file" webkitdirectory directory multiple>
+          <button class="text-button" id="example-button" type="button">Try with an example project instead →</button>
+          <p class="privacy-note"><span>♢</span> Privacy: only folder and file names are inspected. File contents are never read or sent anywhere.</p>
+        </div>
+        <div class="report-panel" id="report-panel" aria-live="polite">
+          <div class="empty-state"><div class="empty-icon">⌕</div><strong>Your report will appear here</strong><span>Choose a folder or load the example project.</span></div>
+        </div>
+      </div>
+      <div class="demo-disclaimer">The browser demo mirrors the current filename-based checks. For the full command-line tool, install RepoPilot from GitHub.</div>
+    </section>
+
+    <section class="install-section">
+      <div class="shell install-inner">
+        <div>
+          <div class="eyebrow">RUN IT LOCALLY</div>
+          <h2>Keep your workflow close to home.</h2>
+          <p>RepoPilot is a lightweight Python command-line tool. Install it from source and create reports on your own machine.</p>
+          <a class="button button-primary" href="https://github.com/flotheunissen/open-source-ai-project" target="_blank" rel="noreferrer">Get RepoPilot on GitHub ↗</a>
+        </div>
+        <div class="code-card">
+          <div class="code-title"><span>TERMINAL</span><button id="copy-command" type="button">Copy commands</button></div>
+          <pre><code>git clone https://github.com/flotheunissen/open-source-ai-project.git
+cd open-source-ai-project
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+
+repopilot .
+repopilot . --json --output report.json</code></pre>
+          <div class="code-foot">Requires Python 3.10 or newer · Windows users: activate with .venv\Scripts\activate</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell contribute-section">
+      <div class="contribute-card">
+        <div class="contribute-copy"><div class="eyebrow">BUILT IN THE OPEN</div><h2>Useful tools get better together.</h2><p>Found a gap, spotted a bug, or have an idea for another check? Open an issue or propose a change. Clear, tested contributions are welcome.</p><div class="hero-actions"><a class="button button-primary" href="https://github.com/flotheunissen/open-source-ai-project/issues" target="_blank" rel="noreferrer">Browse issues ↗</a><a class="button button-quiet" href="https://github.com/flotheunissen/open-source-ai-project/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">Contribution guide</a></div></div>
+        <div class="contribute-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">R</div><span class="orbit-chip chip-one">issues</span><span class="orbit-chip chip-two">ideas</span><span class="orbit-chip chip-three">PRs</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a class="brand" href="#"><span class="brand-mark">R</span><span>RepoPilot</span></a>
+    <p>Local-first repository hygiene checks. MIT licensed.</p>
+    <a href="https://github.com/flotheunissen/open-source-ai-project" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </footer>
+</body>
+</html>
