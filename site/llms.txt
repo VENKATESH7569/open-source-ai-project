@@ -1,0 +1,64 @@
+# RepoPilot
+
+> RepoPilot is a free, MIT-licensed, local-first repository health checker. It provides a Python CLI and a browser demo that look for eight common repository-maintenance signals and turn missing items into a practical checklist.
+
+RepoPilot is intended for open-source maintainers and contributors who want a lightweight way to spot missing repository setup files. It does not require an account or upload project files.
+
+## Try it
+
+- [Browser demo](https://flotheunissen.github.io/open-source-ai-project/): Select a local project folder. The browser demo reads file and directory names in the browser; it does not read file contents or upload files.
+- [GitHub repository](https://github.com/flotheunissen/open-source-ai-project): Source code, installation instructions, issue tracker, and contribution guide.
+- [README](https://github.com/flotheunissen/open-source-ai-project/blob/main/README.md): Project overview and quick start.
+- [Scoring model](https://github.com/flotheunissen/open-source-ai-project/blob/main/docs/SCORING.md): Weights and limitations of each check.
+- [Contributing guide](https://github.com/flotheunissen/open-source-ai-project/blob/main/CONTRIBUTING.md): How to report issues and propose changes.
+- [Issues](https://github.com/flotheunissen/open-source-ai-project/issues): Feature requests and bug reports.
+
+## What it checks
+
+RepoPilot checks for eight structural signals:
+
+1. Project documentation / README.
+2. Open-source licence file.
+3. Automated tests or basic test configuration.
+4. Continuous integration workflow.
+5. Contribution guide.
+6. Git ignore rules.
+7. Security policy.
+8. Examples or documentation directory.
+
+The checks have published weights and produce a score from 0 to 100, a grade, and actionable next steps.
+
+## Use the Python CLI
+
+Requires Python 3.10 or newer. Install from source:
+
+```bash
+git clone https://github.com/flotheunissen/open-source-ai-project.git
+cd open-source-ai-project
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+repopilot .
+```
+
+The CLI can write Markdown or JSON reports:
+
+```bash
+repopilot . --output report.md
+repopilot . --json --output report.json
+```
+
+## Important limitations
+
+- The current CLI inspects expected file and directory paths; it does not evaluate the contents or quality of those files.
+- The score is a lightweight structural checklist, not a quality certificate.
+- RepoPilot is not a static analyser, dependency auditor, secret scanner, or vulnerability detector.
+- The presence of tests does not demonstrate that tests are comprehensive.
+- The browser demo inspects file and directory names only and does not upload files.
+
+## Project details
+
+- License: MIT.
+- Language: Python.
+- Minimum Python version: 3.10.
+- Current package version in project metadata: 0.1.0.
